@@ -39,7 +39,6 @@ I'm also deepening my knowledge of <b>Go and Python</b>, exploring how they can 
 
 <h3>- A little more about me -</h3>
 
-* 🤓 </b>Pronouns:</b> He/Him
 * 🔭 Currently working in NOC at Deal Group
 * 🌱 Continuously learning through hands-on projects and practical experimentation
 * 📚 Software Engineering student
