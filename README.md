@@ -21,8 +21,8 @@ I'm also deepening my knowledge of <b>Go and Python</b>, exploring how they can 
 
 <h3>- Development -</h3>
 
-* <b>Languages:</b> Go, Python, C#
-* <b>Back-end:</b> .NET, ASP.NET Core, Entity Framework, Dapper
+* <b>Languages:</b> Go, Python
+* <b>Back-end:</b> Gin, Cobra, Pytest
 * <b>Databases:</b> PostgreSQL, SQL Server, MongoDB
 * <b>APIs:</b> REST
 
