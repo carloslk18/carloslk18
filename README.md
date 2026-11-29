@@ -39,10 +39,10 @@ I'm also deepening my knowledge of <b>Go and Python</b>, exploring how they can 
 
 <h3>- A little more about me -</h3>
 
-* 🔭 Currently working in NOC at Deal Group
-* 🌱 Continuously learning through hands-on projects and practical experimentation
-* 📚 Software Engineering student
-* 📫 How to reach me: [carloslk18@gmail.com](mailto:carloslk18@gmail.com)
+* Currently working in NOC at Deal Group
+* Continuously learning through hands-on projects and practical experimentation
+* Software Engineering student
+* How to reach me: [carloslk18@gmail.com](mailto:carloslk18@gmail.com)
 
 
 <!-- <h3>- Stats -</h3>
