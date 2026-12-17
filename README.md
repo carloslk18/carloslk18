@@ -30,10 +30,10 @@ I'm also deepening my knowledge of <b>Go and Python</b>, exploring how they can 
 
 <h3>- Currently Learning -</h3>
 
-* Go and Python for Cloud & DevOps
 * Kubernetes and container orchestration
 * Monitoring and observability
 * Cloud architecture and automation
+* Go and Python for Cloud & DevOps
 
 <hr>
 
@@ -43,15 +43,3 @@ I'm also deepening my knowledge of <b>Go and Python</b>, exploring how they can 
 * Continuously learning through hands-on projects and practical experimentation
 * Software Engineering student
 * How to reach me: [carloslk18@gmail.com](mailto:carloslk18@gmail.com)
-
-
-<!-- <h3>- Stats -</h3>
-
- ![GitHub Stats](https://github-readme-streak-stats.herokuapp.com/?user=carloslk18&theme=dark&hide_border=true) -->
-
-<!-- <h3>- Contact -</h3>
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/carlosbarbosa-dev/)
-[![Matrix](https://img.shields.io/badge/matrix-000000?style=for-the-badge&logo=Matrix&logoColor=white)](https://www.linkedin.com/in/carlosbarbosa-dev/)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](https://www.linkedin.com/in/carlosbarbosa-dev/)
-[![Line](https://img.shields.io/badge/Line-00C300?style=for-the-badge&logo=line&logoColor=white)](https://www.linkedin.com/in/carlosbarbosa-dev/) -->
